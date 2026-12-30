@@ -242,6 +242,18 @@ blockchain/
 └── SCANNER_TROUBLESHOOTING.md   # QR scanner debugging
 ```
 
+## 🧰 Utility Scripts
+
+Run these from the project root (they read `.env.local`).
+
+| Script | What it does |
+|---|---|
+| `node setup-env.js` | Helps set up the `.env.local` environment file |
+| `node check-status.js` | Checks that the required environment variables are configured |
+| `node verify-database.js` | Verifies the Firebase database setup (see `DATABASE_SETUP.md`) |
+| `node deploy-contract.js` | Creates a mock contract address for local development |
+| `node add-admin.js` | Adds an admin entry to the `authorized_users` list in Firebase. Edit the email inside the script before running it. |
+
 ## 🎯 Usage Flow
 
 ### 1. Create a Batch (Farmer)
