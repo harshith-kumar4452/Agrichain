@@ -1,8 +1,8 @@
-# 🌾 AgriChain - Blockchain Supply Chain Transparency Platform
+# AgriChain - Blockchain Supply Chain Transparency Platform
 
 A full-stack agricultural supply chain traceability platform built with Next.js 15, React 19, Firebase, and Ethereum/Polygon blockchain integration.
 
-## 📋 Table of Contents
+## Table of Contents
 - [Features](#features)
 - [Tech Stack](#tech-stack)
 - [Prerequisites](#prerequisites)
@@ -13,7 +13,7 @@ A full-stack agricultural supply chain traceability platform built with Next.js 
 - [Firebase Setup](#firebase-setup)
 - [Project Structure](#project-structure)
 
-## ✨ Features
+## Features
 
 - **Role-Based Access Control**: 4 user roles (Farmer, Aggregator, Retailer, Consumer)
 - **Batch Creation**: Farmers can create product batches with QR codes
@@ -24,7 +24,7 @@ A full-stack agricultural supply chain traceability platform built with Next.js 
 - **Responsive Design**: Mobile-first glassmorphic UI with Tailwind CSS
 - **Dashboard Analytics**: Real-time batch monitoring and statistics
 
-## 🛠 Tech Stack
+## Tech Stack
 
 **Frontend:**
 - Next.js 15.5.2 (App Router)
@@ -49,14 +49,14 @@ A full-stack agricultural supply chain traceability platform built with Next.js 
 - qr-scanner
 - jsQR
 
-## 📦 Prerequisites
+## Prerequisites
 
 - Node.js 18+ and npm/yarn
 - Firebase Account (for Realtime Database)
 - Modern browser with camera access (for QR scanning)
 - (Optional) Polygon Mumbai testnet wallet for blockchain features
 
-## 🔐 Environment Variables
+## Environment Variables
 
 Create a `.env.local` file in the root directory:
 
@@ -97,7 +97,7 @@ The Firebase configuration is managed via environment variables in `.env.local`.
 3. Replace the config in `src/lib/firebase.ts` with your credentials
 4. Apply database rules from `database.rules.json` (see [Firebase Setup](#firebase-setup))
 
-## 🚀 Installation
+## Installation
 
 1. **Clone the repository:**
 ```bash
@@ -116,7 +116,7 @@ cp .env.example .env.local
 # Edit .env.local with your values
 ```
 
-## 🏃 Running the Application
+## Running the Application
 
 **Development Mode:**
 ```bash
@@ -133,35 +133,35 @@ npm start
 - Local: http://localhost:3000
 - Network: http://192.168.x.x:3000
 
-## 👥 User Roles & Demo Accounts
+## User Roles & Demo Accounts
 
 The application has 4 role-based demo accounts:
 
-### 1. 🌾 Farmer
+### 1. Farmer
 - **Email:** `farmer@example.com`
 - **Password:** `farmer123`
 - **Access:** Create batches, view dashboard
 - **Home Page:** `/farmer`
 
-### 2. 🚚 Aggregator
+### 2. Aggregator
 - **Email:** `aggregator@example.com`
 - **Password:** `aggregator123`
 - **Access:** Log trace events, view dashboard
 - **Home Page:** `/event`
 
-### 3. 🏪 Retailer
+### 3. Retailer
 - **Email:** `retailer@example.com`
 - **Password:** `retailer123`
 - **Access:** Log trace events, view dashboard
 - **Home Page:** `/event`
 
-### 4. 🔍 Consumer
+### 4. Consumer
 - **Email:** `consumer@example.com`
 - **Password:** `consumer123`
 - **Access:** Verify products via QR scanning
 - **Home Page:** `/verify`
 
-## 🔥 Firebase Setup
+## Firebase Setup
 
 ### Step 1: Apply Database Rules
 
@@ -205,7 +205,7 @@ The app will automatically create these collections:
 - `blockchain_anchors` - Blockchain verification hashes (optional)
 - `users` - User profiles (optional)
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 blockchain/
@@ -242,7 +242,7 @@ blockchain/
 └── SCANNER_TROUBLESHOOTING.md   # QR scanner debugging
 ```
 
-## 🧰 Utility Scripts
+## Utility Scripts
 
 Run these from the project root (they read `.env.local`).
 
@@ -254,7 +254,7 @@ Run these from the project root (they read `.env.local`).
 | `node deploy-contract.js` | Creates a mock contract address for local development |
 | `node add-admin.js` | Adds an admin entry to the `authorized_users` list in Firebase. Edit the email inside the script before running it. |
 
-## 🎯 Usage Flow
+## Usage Flow
 
 ### 1. Create a Batch (Farmer)
 1. Login as farmer
@@ -289,7 +289,7 @@ Run these from the project root (they read `.env.local`).
 4. View complete supply chain history
 5. Check blockchain verification (if enabled)
 
-## 🔧 Development Notes
+## Development Notes
 
 ### Key Features
 
@@ -315,7 +315,7 @@ Run these from the project root (they read `.env.local`).
 - Leave empty if not applicable
 - Fixed in latest version
 
-## 📝 Scripts
+## Scripts
 
 ```bash
 npm run dev          # Start development server
@@ -324,7 +324,7 @@ npm start            # Start production server
 npm run lint         # Run ESLint
 ```
 
-## 🔐 Security Notes
+## Security Notes
 
 **Current Setup (Demo):**
 - Public Firebase read/write access
@@ -340,15 +340,15 @@ npm run lint         # Run ESLint
 - Deploy smart contracts to mainnet
 - Implement rate limiting
 
-## 📄 License
+## License
 
 This is a demo/educational project. Modify and use as needed.
 
-## 🤝 Contributing
+## Contributing
 
 This project is part of a demonstration. For contributions or issues, please contact the maintainer.
 
-## 🆘 Support & Documentation
+## Support & Documentation
 
 - **Firebase Setup**: See `FIREBASE_RULES_SETUP.md`
 - **Blockchain Setup**: See `BLOCKCHAIN_SETUP.md`
@@ -357,4 +357,4 @@ This project is part of a demonstration. For contributions or issues, please con
 
 ---
 
-**Built with ❤️ using Next.js, React, Firebase, and Blockchain Technology**
+**Built with Next.js, React, Firebase, and Blockchain Technology**
